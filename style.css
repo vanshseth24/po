@@ -1,0 +1,145 @@
+body{
+  font-family: "Montserrat", sans-serif;
+  margin:0%;
+  background-color: black;
+  color: white;
+  overflow: hidden;
+  ;
+}
+
+.main{
+    display: flex;
+    height: 100vh;
+}
+
+.slidebar{
+    background-color:black; 
+    width: 300px;
+    padding-left: o.5%;
+    padding-bottom: 0.5%;
+
+}
+
+.main-containt{
+    background-color:black;
+    flex: 1;
+    overflow: auto;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.facebook{
+    img{
+        height: 25px;
+        width: 25px;
+        
+    }
+    text-align: center;
+    padding: 10px;
+    
+}
+.instagram{
+    img{
+        height: 25px;
+        width: 25px;
+    }
+      text-align: center;
+      padding: 10px;
+}
+
+.gmail{
+    img{
+        height: 25px;
+        width: 25px;
+    }
+      text-align: center;
+      padding: 10px;
+}
+
+.home{
+    background-color: black;
+    padding: 10px;
+    
+    
+}
+.projects{
+    background-color: black;
+    padding: 10px;
+}
+.contacts{
+    background-color:black;
+    opacity: 45%;
+    padding: 10px;
+    
+}
+.quote{
+    padding: 10px;
+
+}
+
+a:hover{
+color:cornflowerblue;
+}
+
+.intro{
+    img{
+        height: 200px;;
+        width: 300px;
+
+    }
+}
+
+.resume{
+    button{
+        margin: 1%;
+        position:sticky;
+        top: 68%;
+        left: 82%;
+        border-radius: 1.5rem;
+        height: 30px;
+        width: 110px;
+        font-family:  "Montserrat", sans-serif;
+        font-weight: bold;
+        
+    }
+}
+
+button:hover{
+    background-color:cornflowerblue;
+}
+
+.skills-paragraph{
+    padding-left: 0.8%;
+    background-color: black;
+    color:cornflowerblue ;
+    
+}
+
+.keylinks{
+    img{
+        height: 50px;
+        width: 50px;
+    }
+}
+
+.vscode{
+    margin-right: 5%;
+}
+
+.mdncdn{
+    margin-right: 5%;
+}
+
+.fontawsome{
+    margin-right: 5%;
+}
+
+@media(max-width:480px)
+{
+font-size:1.2rem;
+padding: 20px;
+}
+header{
+    font-size: 1.3rem;
+}
